@@ -11,7 +11,7 @@ ollama_model: kharchatracker
 
 modelscope_repo_id: Abdullah_AMJ/kharchatracker
 modelscope_gguf_url: https://www.modelscope.cn/models/Abdullah_AMJ/kharchatracker
-demo_video_url: "[https://lnkd.in/p/d_Y6azaB]"
+demo_video_url: "[https://lnkd.in/p/d_Y6azaB](https://lnkd.in/p/d_Y6azaB)"
 
 summary: >
   Offline-first Roman Urdu + English personal finance ledger (KharchaTracker)
